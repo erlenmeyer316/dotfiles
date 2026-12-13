@@ -1,0 +1,11 @@
+base-audio
+base-bluetooth
+base-networking
+base-printing
+base-storage
+base-tools
+base-xorg
+pkg-syncthing-official
+wm-modal
+wm-tmux
+wm-tmax
